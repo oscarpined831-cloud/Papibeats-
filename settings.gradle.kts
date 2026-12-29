@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Papibeats God Mode"
+rootProject.name = "PapibeatsV2Core"
 include(":app")
